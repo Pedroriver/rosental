@@ -1,0 +1,9 @@
+ROSENTAL, INTRODUCCIÓN Y CAPÍTULOS I Y II — RESUMEN
+
+1. Deja index.html, estilo.css, script.js y portada.webp en la misma carpeta, sin renombrarlos.
+2. Abre index.html con doble clic.
+3. La portada es portada.webp; si la mueves o la renombras, no se verá.
+
+Para cambiar la página:
+- El título, la introducción y los resúmenes de los dos capítulos están en index.html, en ese orden.
+- Los colores y el tamaño de letra están al principio de estilo.css.
